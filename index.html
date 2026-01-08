@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Spotify Premium | VN Sensi</title>
+<title>VN Sensi | Spotify & Produtos</title>
 
 <style>
 *{box-sizing:border-box}
@@ -22,19 +22,14 @@ header{
 }
 
 header img{
-  max-width:180px;
-  margin-bottom:20px;
-}
-
-header h1{
-  font-size:2.2rem;
-  color:#c77dff;
+  max-width:170px;
+  margin-bottom:15px;
 }
 
 /* BOTÕES */
 .btn{
   display:inline-block;
-  margin-top:20px;
+  margin-top:18px;
   padding:14px 34px;
   border-radius:30px;
   background:#1db954;
@@ -51,54 +46,75 @@ header h1{
   box-shadow:0 0 20px rgba(30,215,96,.8);
 }
 
-/* CONTAINER */
-.container{
-  max-width:900px;
-  margin:auto;
-  padding:20px;
-}
-
-/* PRODUTO */
-.product{
-  background:linear-gradient(145deg,#121212,#000);
-  border-radius:22px;
-  padding:30px;
+/* SPOTIFY AREA */
+.spotify{
+  background:linear-gradient(135deg,#1db954,#1ed760);
+  color:#000;
+  padding:60px 20px;
   text-align:center;
-  box-shadow:0 0 45px rgba(30,215,96,.5);
 }
 
-.product img{
-  width:100%;
-  border-radius:18px;
-  margin-bottom:25px;
-}
-
-.product h2{
-  font-size:2rem;
+.spotify h1{
+  font-size:2.4rem;
   margin-bottom:10px;
 }
 
-.product p{
-  color:#ddd;
-  font-size:1.05rem;
+.spotify p{
+  font-size:1.1rem;
 }
 
 .old{
   text-decoration:line-through;
-  color:#999;
-  margin-top:10px;
+  color:#333;
 }
 
 .price{
-  font-size:2.4rem;
+  font-size:2.6rem;
   font-weight:bold;
   margin:10px 0;
-  color:#1db954;
+}
+
+/* CONTAINER */
+.container{
+  max-width:1200px;
+  margin:auto;
+  padding:60px 20px;
+}
+
+/* PRODUTOS */
+.products{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:30px;
+}
+
+.card{
+  background:linear-gradient(145deg,#2a0045,#12001f);
+  border-radius:18px;
+  padding:30px;
+  text-align:center;
+  border:1px solid #7a1fff;
+  box-shadow:0 0 25px rgba(122,31,255,.35);
+  transition:.3s;
+}
+
+.card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 0 40px rgba(199,125,255,.8);
+}
+
+.card h3{
+  color:#e0b3ff;
+}
+
+.card .price{
+  color:#fff;
+  font-size:1.9rem;
 }
 
 /* PIX */
 .pix{
-  margin-top:50px;
+  margin-top:60px;
   background:#12001f;
   border-radius:18px;
   padding:30px;
@@ -148,12 +164,6 @@ footer{
   border-top:1px solid #7a1fff;
 }
 
-.secure-text{
-  margin-top:15px;
-  color:#4dff88;
-  font-weight:bold;
-}
-
 /* ANIMAÇÃO */
 .reveal{
   opacity:0;
@@ -172,23 +182,53 @@ footer{
 
 <header class="reveal">
   <img src="assets/logo.png" alt="VN Sensi">
-  <h1>Oferta Especial Spotify Premium</h1>
 </header>
 
+<!-- SPOTIFY -->
+<section class="spotify reveal">
+  <h1>Spotify Premium — 2 Meses</h1>
+  <p>Baixe músicas para ouvir offline, sem anúncios e com qualidade máxima.</p>
+
+  <p class="old">De R$ 47,90</p>
+  <p class="price">Por R$ 20,90</p>
+
+  <a href="#pix" class="btn">Comprar via Pix</a>
+</section>
+
+<!-- OUTROS PRODUTOS -->
 <section class="container">
 
-  <div class="product reveal">
-    <img src="assets/spotify-banner.png" alt="Spotify Premium">
+  <h2 style="text-align:center;color:#c77dff;margin-bottom:40px;" class="reveal">
+    🎮 Outros Produtos
+  </h2>
 
-    <h2>Spotify Premium — 2 Meses</h2>
-    <p>Baixe músicas para ouvir offline, sem anúncios e com qualidade máxima.</p>
+  <div class="products">
+    <div class="card reveal">
+      <h3>SENSI INICIAL</h3>
+      <p class="price">R$ 5,90</p>
+      <a href="#pix" class="btn">Comprar</a>
+    </div>
 
-    <p class="old">De R$ 47,90</p>
-    <p class="price">Por R$ 20,90</p>
+    <div class="card reveal">
+      <h3>PACK SENSI INICIAL FULL</h3>
+      <p class="price">R$ 9,90</p>
+      <a href="#pix" class="btn">Comprar</a>
+    </div>
 
-    <a href="#pix" class="btn">Comprar via Pix</a>
+    <div class="card reveal">
+      <h3>SENSI VIP</h3>
+      <p class="price">R$ 15,90</p>
+      <a href="#pix" class="btn">Comprar</a>
+    </div>
+
+    <div class="card reveal">
+      <h3>PAINEL AUXÍLIO</h3>
+      <p class="price">R$ 29,90</p>
+      <a href="#pix" class="btn">Comprar</a>
+    </div>
   </div>
 
+  <!-- PIX -->
   <div id="pix" class="pix reveal">
     <h3>Pagamento via Pix</h3>
 
@@ -206,22 +246,20 @@ footer{
         Ticket do Discord
       </a>
     </div>
-  </div>
 
-  <!-- SELOS DE SEGURANÇA -->
-  <div class="seals reveal">
-    <img src="assets/secure-ssl.png" alt="SSL Seguro">
-    <img src="assets/secure-pix.png" alt="Pix Seguro">
-    <img src="assets/secure-delivery.png" alt="Entrega Digital">
-    <img src="assets/secure-protected.png" alt="Site Protegido">
+    <div class="seals">
+      <img src="assets/secure-ssl.png" alt="SSL Seguro">
+      <img src="assets/secure-pix.png" alt="Pix Seguro">
+      <img src="assets/secure-delivery.png" alt="Entrega Digital">
+      <img src="assets/secure-protected.png" alt="Site Protegido">
+    </div>
   </div>
 
 </section>
 
 <footer>
   <p>© 2026 VN Sensi — Todos os direitos reservados</p>
-  <p>Spotify é marca registrada de seus respectivos proprietários</p>
-  <div class="secure-text">🔒 COMPRA 100% SEGURA • PAGAMENTO PROTEGIDO • ENTREGA DIGITAL</div>
+  <p>🔒 Compra 100% segura • Pagamento protegido • Entrega digital</p>
 </footer>
 
 <script>
